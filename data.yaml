@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Car', 'Person']
+
+roboflow:
+  workspace: test-0wdss
+  project: car-person-nebip
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-0wdss/car-person-nebip/dataset/1
